@@ -49,7 +49,7 @@
     "karma-jasmine-html-reporter": "~2.1.0",
     "tailwindcss-motion": "^1.1.0",
     "typescript": "~5.7.2",
-    "wrangler": "^3.72.3"
+    "wrangler": "4.13.0"
   },
   "scarfSettings": {
     "enabled": false
